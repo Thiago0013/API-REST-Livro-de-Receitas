@@ -54,4 +54,12 @@ public class Receita {
     public void setDificuldade(String dificuldade) {
         this.dificuldade = dificuldade;
     }
+
+    public void setModoPreparo(String modoPreparo) {
+        this.modoPreparo = modoPreparo;
+    }
+
+    public String getModoPreparo() {
+        return modoPreparo;
+    }
 }

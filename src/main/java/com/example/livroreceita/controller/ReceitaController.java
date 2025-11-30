@@ -23,4 +23,14 @@ public class ReceitaController {
     public List<Receita> listar(){
         return service.listar();
     }
+
+    @GetMapping("/search")
+    public List<Receita> buscar(@RequestParam String titulo){
+        return service.buscar(titulo);
+    }
+
+    @PutMapping("/{id}")
+    public Receita modificar(@PathVariable Long id, @RequestBody ReceitaDTO dto){
+        return service.modificar(id, dto);
+    }
 }
